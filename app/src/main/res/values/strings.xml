@@ -1,0 +1,94 @@
+<resources>
+    <!-- Start Activity -->
+    <string name="app_name">Book Badminton Court</string>
+    <string name="title_app">Reservation\n——— of ———\nBadminton</string>
+    <!-- Login Activity -->
+    <string name="title_login">Login</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="text_account">Don\'t have an Account?</string>
+    <string name="text_register">Sign up</string>
+    <string name="text_login">Login</string>
+    <!-- Register Activity -->
+    <string name="text_signup">Sign up</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="text_account2">Already have an Account?</string>
+    <string name="email_hint">Email</string>
+    <string name="phone_hint">Phone</string>
+    <string name="let_s_booking">Let\'s Booking!</string>
+    <!-- Main Activity & Detail Activity -->
+    <string name="logo_image">Logo Image</string>
+    <array name="logo_images">
+        <item>@drawable/sena_center_sport</item>
+        <item>@drawable/lex_dee</item>
+        <item>@drawable/r_ma_badminton</item>
+        <item>@drawable/winner_sports_avenue</item>
+        <item>@drawable/the_racquet_club</item>
+    </array>
+    <array name="court_name">
+        <item>Sena Center Sport</item>
+        <item>Lee Dee</item>
+        <item>R-ma Badminton</item>
+        <item>Winner Sports Avenue</item>
+        <item>The Racquet Club</item>
+    </array>
+    <string-array name="address_info">
+        <item>Ladprao</item>
+        <item>Kasetsart University</item>
+        <item>The Mall Ngamwongwan</item>
+        <item>Huai Khwang</item>
+        <item>Sukhumvit</item>
+    </string-array>
+    <string-array name="court_details">
+        <item>\t\t\t\t\tIt is an old stadium that has been built for over twenty years. But it has been renovated and renamed "Sena Center Sport &amp; Learning", in addition to the badminton court There are also many tutorial schools and restaurants. Moreover, there is a driving range as well. After hitting badminton. \n\n \t\t\t\t\tThere are 15 courts here, plus all courts are rubber soles. Complete facilities There is a shower room. There\'s a lot of parking. It\'s cheap. \n\n
+                <b>Address:</b> Lad Pla Khao Road (near Wang Hin intersection) Ladprao \n
+                <b>Number of courts:</b> 15 courts \n
+                <b>Phone number:</b> 02-940-3555 ext. 16-17 \n
+                <b>Opening hours:</b> Everyday 09.00 AM to 23.00 PM. \n
+                <b>Price per hour:</b> 110 – 120 baht
+        </item>
+        <item>\t\t\t\t\tEven though the name is "Lex" But the field is not as small as it\'s name because there are 12 courts, 10 rubber courts and 2 parquet courts, plus it is convenient to travel, opposite Kasetsart University on the Vibhavadi side. \n\n \t\t\t\t\tRestaurants, badminton equipment stores are all there. Anyone who wants to hit, don\'t forget to bring your badminton shoes. rubber floor as well Because here, sandals are not allowed. or hard-soled shoes to play But if anyone really doesn\'t have one The court is also available for rent. Both shoes and badminton rackets, so you can come empty-handed. \n\n
+                <b>Address:</b> Opposite Kasetsart University, Vibhavadi side \n
+                <b>Number of courts:</b> 12 courts \n
+                <b>Phone number:</b> 08-3433-3724 \n
+                <b>Opening hours:</b> Monday - Friday 10.00 AM - 22.00 PM, Saturday - Sunday 8.00 AM to 22.00 PM. \n
+                <b>Price per hour:</b> 140 – 160 baht
+        </item>
+        <item>\t\t\t\t\tWhoever goes to this field must give a thumbs up. 10 standard rubber courts, absolutely no slippery And I would like to secretly say that the atmosphere is very good. The interior is spotless. The important thing is that the air conditioner is also installed. No matter how hot the weather is, don\'t be afraid. After hitting the hunger, there are restaurants and coffee shops waiting for us. Plus, court rentals are not expensive, only 140 baht per hour, so good. But don\'t forget to call and make a reservation first. Good things have to be split up a bit. \n\n
+                <b>Address:</b> Nonthaburi Province (At The Mall Ngamwongwan) \n
+                <b>Number of courts:</b> 10 courts \n
+                <b>Phone number:</b> 06-1364-2455 \n
+                <b>Opening hours:</b> Open daily from 9.00 AM to 22.00 PM. \n
+                <b>Price per hour:</b> 140 baht
+        </item>
+        <item>\t\t\t\t\tIt is a large badminton court near Ratchada. In this area, there is not only a bad court. but also a center that gathers activities in exercise whether it is a fitness center, a boxing stadium, a simulation room next year For those who do not have equipment for the entire badminton court, there are equipment available for rent. \n\n
+                <b>Address:</b> 39/4 Pracharat Bamphen 24 Road, Samsen Nok, Huai Khwang, Bangkok 10310 \n
+                <b>Number of courts:</b> 7 courts \n
+                <b>Phone number:</b> 093-757-2947 \n
+                <b>Opening hours:</b> Monday - Friday from 10:00 AM to 9:00 PM, Saturday from 8:00 AM to 9:00 PM, Sunday from 8:00 AM to 8:00 PM. \n
+                <b>Price per hour:</b> 60 - 80 baht
+        </item>
+        <item>\t\t\t\t\tThis badminton court is a badminton court under a sports club that is specially designed for people who want to exercise. In addition to badminton courts, there are also other sports. To play many more for children and youth who are interested in badminton. Within this club, there are also classes for youngsters. In order to play badminton correctly and can be used to build on yourself in the future. \n\n
+                <b>Address:</b> Sukhumvit 49/9 Road, Khlong Tan Nuea, Watthana, Bangkok 10110 \n
+                <b>Number of courts:</b> 13 courts \n
+                <b>Phone number:</b> 02-119-7200 \n
+                <b>Opening hours:</b> Open daily from 6:00 AM to 11:00 PM. \n
+                <b>Price per hour:</b> 200 baht
+        </item>
+    </string-array>
+    <!-- Court Activity -->
+    <string name="booking_court">Booking Court</string>
+    <!-- Confirm Activity -->
+    <string name="date_picker">Date Picker</string>
+    <string name="select_date">Select Date</string>
+    <string name="time_picker">Time Picker</string>
+    <string name="select_time">Select Time</string>
+    <string name="booking_time">Booking Time</string>
+    <string name="available">Available</string>
+    <string name="not_available">Not Available</string>
+    <string name="own_booked">Own Booked</string>
+    <string name="booking">Booking</string>
+    <string name="confirm_button">Confirm</string>
+    <!-- Options Menu -->
+    <string name="logout_button">Logout</string>
+</resources>

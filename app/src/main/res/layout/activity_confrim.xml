@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp"
+    tools:context=".ActivityClass.ConfirmActivity">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <Button
+            android:id="@+id/datePickerButton"
+            style="@style/Widget.AppCompat.Spinner.DropDown"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginEnd="15dp"
+            android:layout_toStartOf="@id/dummyView"
+            android:onClick="showDatePicker"
+            android:text="@string/select_date"
+            android:textAlignment="textStart"
+            android:textColor="@color/black"
+            app:icon="@drawable/ic_calendar" />
+
+        <View
+            android:id="@+id/dummyView"
+            android:layout_width="1dp"
+            android:layout_height="1dp"
+            android:layout_centerHorizontal="true"
+            android:layout_margin="20dp" />
+
+        <!--        <Button-->
+        <!--            android:id="@+id/timePickerButton"-->
+        <!--            style="@style/Widget.AppCompat.Spinner.DropDown"-->
+        <!--            android:layout_width="wrap_content"-->
+        <!--            android:layout_height="wrap_content"-->
+        <!--            android:layout_alignParentEnd="true"-->
+        <!--            android:layout_toEndOf="@id/dummyView"-->
+        <!--            android:onClick="showTimePicker"-->
+        <!--            android:text="@string/select_time"-->
+        <!--            android:textAlignment="textStart"-->
+        <!--            android:textColor="@color/black"-->
+        <!--            app:icon="@drawable/ic_clock"  />-->
+
+        <RelativeLayout
+            android:id="@+id/details_icon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_toEndOf="@id/dummyView">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:drawablePadding="12dp"
+                    android:text="@string/available"
+                    android:textStyle="bold"
+                    app:drawableStartCompat="@drawable/ic_select_confirm_gray_info" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:drawablePadding="12dp"
+                    android:text="@string/not_available"
+                    android:textStyle="bold"
+                    app:drawableStartCompat="@drawable/ic_select_confirm_red_info" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:drawablePadding="12dp"
+                    android:text="@string/own_booked"
+                    android:textStyle="bold"
+                    app:drawableStartCompat="@drawable/ic_select_confirm_green_info" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:drawablePadding="12dp"
+                    android:text="@string/booking"
+                    android:textStyle="bold"
+                    app:drawableStartCompat="@drawable/ic_select_confirm_blue_info" />
+
+            </LinearLayout>
+
+        </RelativeLayout>
+
+    </RelativeLayout>
+
+    <View
+        android:id="@+id/line1"
+        android:layout_width="match_parent"
+        android:layout_height="3dp"
+        android:layout_marginTop="16dp"
+        android:background="@color/dark_blue" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/bookingRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_weight="1"
+        android:layoutAnimation="@anim/recycler_animation" />
+
+    <View
+        android:id="@+id/line2"
+        android:layout_width="match_parent"
+        android:layout_height="3dp"
+        android:layout_marginTop="8dp"
+        android:background="@color/dark_blue" />
+
+    <TextView
+        android:id="@+id/showResult"
+        style="@style/TextAppearance.AppCompat.Caption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textAlignment="center"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp">
+
+        <Button
+            android:id="@+id/confirm_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/custom_button"
+            android:onClick="courtConfirm"
+            android:text="@string/confirm_button"
+            android:textColor="@color/dark_blue"
+            android:textStyle="bold" />
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            android:layout_width="30dp"
+            android:layout_height="wrap_content"
+            android:layout_alignEnd="@+id/confirm_button"
+            android:layout_marginEnd="110dp"
+            android:translationZ="3dp"
+            android:visibility="invisible" />
+
+    </RelativeLayout>
+
+</LinearLayout>

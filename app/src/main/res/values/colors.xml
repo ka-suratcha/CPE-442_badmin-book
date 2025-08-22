@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="soft_blue">#D7E9F7</color>
+    <color name="dark_blue">#134C79</color>
+    <color name="brown">#421302</color>
+    <color name="picotee_blue">#122D5C</color>
+    <color name="bonnet_blue">#0B1876</color>
+    <color name="navy_blue">#011F55</color>
+    <color name="red">#CB0B0B</color>
+    <array name="color_list">
+        <item>@color/brown</item>
+        <item>@color/black</item>
+        <item>@color/picotee_blue</item>
+        <item>@color/bonnet_blue</item>
+        <item>@color/navy_blue</item>
+    </array>
+</resources>

@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "626896283290",
+    "project_id": "badmintoncourtbookingapp",
+    "storage_bucket": "badmintoncourtbookingapp.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:626896283290:android:f557384d4a750c94c7e123",
+        "android_client_info": {
+          "package_name": "com.example.badmintoncourtbooking"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "626896283290-gpf6175j28ssv44poqtq9qlm4va0dc17.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tni.badmintoncourtbooking",
+            "certificate_hash": "a789e505c817a122ea906ea6eaa3d48b3a30ab18"
+          }
+        },
+        {
+          "client_id": "626896283290-kdg6ohbor0ehg0ohtja5lqe5lf2h670v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3EIZNUpk1bBnfM_r49dVC3dZJvYrPUQ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "626896283290-kdg6ohbor0ehg0ohtja5lqe5lf2h670v.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
